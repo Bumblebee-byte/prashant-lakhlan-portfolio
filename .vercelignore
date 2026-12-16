@@ -1,0 +1,4 @@
+.sites-checkout/
+.git/
+.env*
+README.md

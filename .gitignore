@@ -1,0 +1,4 @@
+.sites-checkout/
+.vercel/
+.env*
+node_modules/
