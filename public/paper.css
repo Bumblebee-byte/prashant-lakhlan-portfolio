@@ -31,3 +31,4 @@ nav,.cv,.git{font:14px Arial;color:var(--dim)}
 body h2,body .card h3,body dialog h2{font:400 clamp(44px,6vw,80px)/1.1 Instrument;letter-spacing:-.02em}
 body .card h3{font-size:35px}body dialog{background:var(--paper);color:var(--ink)}
 @media(max-width:760px){header{gap:12px;height:66px}header nav{display:none}.brand{font-size:24px}.git{padding:8px 12px}.landing p{font-size:16px}.badge{letter-spacing:.4px;font-size:10px}.qa{padding:15px}.facts b{padding:0 1px}.actions{font-size:13px;gap:14px}.options button{font:12px Arial}.landing h1{font-size:16vw}.qa strong{font-size:22px}}
+.art.burger{grid-template-rows:100%;background:#f6d9b4}.burger img{width:auto;height:78%;max-width:85%;object-fit:contain}

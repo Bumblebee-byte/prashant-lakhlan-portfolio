@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210">
+<g fill="#ff8732">
+<path d="M16 58C16 24 56 7 110 7s94 17 94 51c0 5-4 7-9 7H25q-9 0-9-7"/>
+<path d="M16 164q0-5 8-5h172q8 0 8 5c-3 28-40 39-94 39s-91-11-94-39"/>
+</g>
+<g fill="#d62300" stroke="#d62300" stroke-width="3" stroke-linejoin="round" font-family="Arial Black,Arial,sans-serif" font-weight="1000" text-anchor="middle">
+<text x="110" y="103" font-size="44" textLength="187" lengthAdjust="spacingAndGlyphs">BURGER</text>
+<text x="110" y="151" font-size="56" textLength="187" lengthAdjust="spacingAndGlyphs">KING</text>
+</g></svg>
