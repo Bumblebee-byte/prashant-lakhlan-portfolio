@@ -137,6 +137,7 @@ const previews = {
 for (const p of work) {
   const card = document.createElement('article');
   card.className = 'project';
+  card.id = 'project-' + p.art;
   const link = p.repo ? '<a href="https://github.com/Bumblebee-byte/'+p.repo+'">GitHub ↗</a>' : '<time>'+p.date+'</time>';
   card.innerHTML = '<div class="preview" aria-hidden="true">'+previews[p.art]+'</div>'+
     '<div class="summary"><div class="meta"><span>'+p.type+'</span>'+link+'</div>'+
