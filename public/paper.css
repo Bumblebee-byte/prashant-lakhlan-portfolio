@@ -1,0 +1,33 @@
+@font-face{font-family:Instrument;src:url(InstrumentSerif-Regular.ttf);font-display:swap}
+@font-face{font-family:Instrument;src:url(InstrumentSerif-Italic.ttf);font-style:italic;font-display:swap}
+:root{--paper:#ede5d2;--ink:#1c1410;--accent:#a64722;--line:#ccbba0;--dim:#594637}
+body{background:var(--paper);color:var(--ink)}
+body:before{content:"";position:absolute;inset:0 0 auto;height:1050px;background:radial-gradient(#9a765e55 .8px,transparent 1px) center/19px 19px;mask-image:linear-gradient(#0008,black 46%,transparent);z-index:-1}
+header,main{width:min(92%,1100px)}
+header{height:76px;gap:24px}
+.brand{display:block;font:30px Instrument;letter-spacing:-.6px}
+.brand span,em{color:var(--accent)}
+nav,.cv,.git{font:14px Arial;color:var(--dim)}
+.git,.actions a:first-child{color:var(--paper);background:var(--ink);border-radius:30px;padding:10px 18px}
+.landing{text-align:center;padding:clamp(45px,7vh,100px) 0 88px;display:flex;flex-direction:column;align-items:center}
+.badge,.facts,.options button,.qa small{font:11px/1.5 monospace;color:var(--dim)}
+.badge{display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:1.3px;padding:7px 14px;border:1px solid var(--line);background:#e7dcc8;border-radius:40px}
+.badge i{background:#be5c33;width:7px;height:7px;border-radius:50%;box-shadow:0 0 8px #be5c33}
+.landing h1{font:400 clamp(64px,8.3vw,112px)/.96 Instrument,serif;letter-spacing:-.025em;margin:32px 0 24px;text-transform:none}
+.landing p{font:17px/1.6 Arial;color:var(--dim);max-width:630px;margin:0 0 10px}
+.facts{margin:10px 0 26px}.facts b{padding:0 7px;color:var(--accent)}
+.qa{width:min(100%,580px);background:#f6efdf;border:1px solid var(--line);border-radius:21px;padding:20px;text-align:left;box-shadow:0 12px 35px #65341010}
+.qahead,.actions,.options,#ask{display:flex;align-items:center;gap:12px}
+.avatar{background:var(--accent);border-radius:50%;width:44px;height:44px;text-align:center;color:white;font:italic 30px/44px Instrument}
+.qa strong{font:25px/1.1 Instrument}.qa small{display:block;text-transform:none;letter-spacing:0}
+.options{flex-wrap:wrap;gap:6px;margin:16px 0}
+.options button,#ask{border-radius:26px;border:1px solid var(--line);background:transparent;padding:7px 11px}
+.qa button{cursor:pointer}.options button:hover{background:#ead9bc}
+#ask{background:#fffaf0;padding:5px 5px 5px 15px}
+#ask input{flex:1;min-width:0;font:15px Arial;border:none;background:none;color:var(--ink)}
+#ask button{border:0;border-radius:50%;background:var(--ink);color:white;font-size:22px;width:38px;height:38px}
+#answer{font:15px/1.6 Arial;margin:15px 0;overflow-wrap:anywhere}
+.actions{margin-top:26px;gap:22px;flex-wrap:wrap;justify-content:center;font-size:14px}
+body h2,body .card h3,body dialog h2{font:400 clamp(44px,6vw,80px)/1.1 Instrument;letter-spacing:-.02em}
+body .card h3{font-size:35px}body dialog{background:var(--paper);color:var(--ink)}
+@media(max-width:760px){header{gap:12px;height:66px}header nav{display:none}.brand{font-size:24px}.git{padding:8px 12px}.landing p{font-size:16px}.badge{letter-spacing:.4px;font-size:10px}.qa{padding:15px}.facts b{padding:0 1px}.actions{font-size:13px;gap:14px}.options button{font:12px Arial}.landing h1{font-size:16vw}.qa strong{font-size:22px}}
